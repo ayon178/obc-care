@@ -2320,5 +2320,20 @@
         "Die von Facebook veröffentlichte Datenrichtlinie, die unter <a href='https://www.facebook.com/privacy/policy/' target='_blank' rel='noopener noreferrer' class='text-[#194479] underline'>Meta Privacy Policy - Wie Meta Nutzerdaten erfasst und verwendet</a> abrufbar ist, gibt Aufschluss über die Erhebung, Verarbeitung und Nutzung personenbezogener Daten durch Facebook. Ferner wird dort erläutert, welche Einstellungsmöglichkeiten Facebook zum Schutz der Privatsphäre der betroffenen Person bietet. Zudem sind unterschiedliche Applikationen erhältlich, die es ermöglichen, eine Datenübermittlung an Facebook zu unterdrücken."
       ]
     }
+  },
+  "AboutUsPage": {
+    "section4": {
+      "title": "ERKUNDEN SIE OBC CARE",
+      "subtitle": "OBC Care ist stolz darauf, Teil der OBC Care zu sein und vertrauenswürdige Transportlösungen in spezialisierten Branchen anzubieten. Erkunden Sie unsere Unternehmensfamilie und finden Sie den Service, der Ihren Bedürfnissen am besten entspricht.",
+      "opt1Title": "OBC Pet Care",
+      "opt1Desc": "Professioneller Tiertransport im In- und Ausland für Hunde, Katzen, Vögel, Reptilien, exotische Tiere und mehr.",
+      "opt1Btn": "OBC Pet Care besuchen",
+      "opt2Title": "OBC Life Care",
+      "opt2Desc": "Spezialisierte medizinische Logistik für Stammzellen, Organe, Pharmazeutika, Laborproben und andere lebensrettende Gesundheitssendungen.",
+      "opt2Btn": "OBC Life Care besuchen",
+      "opt3Title": "OBC Care",
+      "opt3Desc": "Professionelle Onboard-Kurierlösungen für dringende, hochwertige und zeitkritische Sendungen weltweit.",
+      "opt3Current": "Sie sind hier"
+    }
   }
 }
