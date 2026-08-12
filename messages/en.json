@@ -2116,7 +2116,10 @@
     "commercialRegisterValue": "Cologne Local Court, HRA 37284",
     "vatIdLabel": "VAT ID:",
     "editorialTitle": "Editorial responsibility for the content according to §55 RStV:",
-    "editorialPerson": "Eugen Reimer"
+    "editorialPerson": "Eugen Reimer",
+    "aiNoticeTitle": "Transparency Notice (EU AI Act)",
+    "aiNoticeAct": "AI-generated or AI-manipulated content that could reasonably be mistaken as real must be clearly disclosed when shared professionally within the European Union.",
+    "aiNoticeText": "Certain images displayed on this website are AI-generated or AI-assisted illustrations. These visuals are used for marketing and informational purposes only and should not be interpreted as photographs of real people, facilities, shipments, or actual events."
   },
   "Terms": {
     "title": "Terms and Conditions",

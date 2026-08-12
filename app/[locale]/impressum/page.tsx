@@ -54,6 +54,12 @@ export default function ImpressumPage() {
               />
               <p className="mt-4 font-medium text-[#194479]">{t("editorialPerson")}</p>
             </section>
+
+            <section className="bg-gray-50 p-6 rounded-xl border-l-4 border-[#194479]">
+              <h2 className="headingFont text-lg font-semibold text-[#194479] mb-2 mt-0">{t("aiNoticeTitle")}</h2>
+              <p className="text-sm text-gray-500 mb-3 italic">{t("aiNoticeAct")}</p>
+              <p className="mb-0">{t("aiNoticeText")}</p>
+            </section>
           </div>
         </div>
       </div>

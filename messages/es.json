@@ -2119,7 +2119,10 @@
     "commercialRegisterValue": "Juzgado Local de Colonia, HRA 37284",
     "vatIdLabel": "NIF-IVA:",
     "editorialTitle": "Responsabilidad editorial del contenido según §55 RStV:",
-    "editorialPerson": "Eugen Reimer"
+    "editorialPerson": "Eugen Reimer",
+    "aiNoticeTitle": "Aviso de transparencia (Ley de IA de la UE)",
+    "aiNoticeAct": "De acuerdo con la Ley de IA de la UE, los contenidos generados o manipulados por IA que razonablemente puedan confundirse con contenidos reales deben revelarse claramente cuando se compartan profesionalmente dentro de la Unión Europea.",
+    "aiNoticeText": "Algunas imágenes mostradas en este sitio web son ilustraciones generadas o asistidas por IA. Estos elementos visuales se utilizan únicamente con fines informativos y de marketing y no deben interpretarse como fotografías de personas, instalaciones, envíos o eventos reales."
   },
   "Terms": {
     "title": "Términos y Condiciones",

@@ -2119,7 +2119,10 @@
     "commercialRegisterValue": "Amtsgericht Köln, HRA 37284",
     "vatIdLabel": "USt-IdNr.:",
     "editorialTitle": "Verantwortlich für den Inhalt nach § 55 RStV:",
-    "editorialPerson": "Eugen Reimer"
+    "editorialPerson": "Eugen Reimer",
+    "aiNoticeTitle": "Transparenzhinweis (EU-KI-Gesetz)",
+    "aiNoticeAct": "Gemäß dem EU AI Act (EU-KI-Gesetz) müssen KI-generierte oder KI-manipulierte Inhalte, die fälschlicherweise für echt gehalten werden könnten, bei der professionellen Weitergabe innerhalb der Europäischen Union eindeutig offengelegt werden.",
+    "aiNoticeText": "Einige auf dieser Website angezeigten Bilder sind KI-generierte oder KI-gestützte Illustrationen. Diese visuellen Darstellungen dienen ausschließlich Marketing- und Informationszwecken und sollten nicht als Fotografien realer Personen, Einrichtungen, Sendungen oder tatsächlicher Ereignisse interpretiert werden."
   },
   "Terms": {
     "title": "Allgemeine Geschäftsbedingungen",
