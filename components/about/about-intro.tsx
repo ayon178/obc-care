@@ -13,7 +13,7 @@ export default function AboutIntro() {
   return (
     <section className="py-20 md:py-28 bg-white overflow-hidden">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           
           {/* Text Content */}
           <motion.div
@@ -49,9 +49,9 @@ export default function AboutIntro() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: isMobile ? 0.6 : 0.8 }}
-            className="relative flex justify-center lg:justify-end w-full"
+            className="relative"
           >
-            <div className="relative aspect-square h-full w-full max-w-[500px] rounded-lg overflow-hidden shadow-xl bg-gray-50/50 border border-gray-100">
+            <div className="relative h-[500px] w-full rounded-lg overflow-hidden shadow-xl bg-gray-50/50 border border-gray-100">
               <div className="absolute inset-0 flex items-center justify-center p-12">
                 <Image
                   src="/images/design-mode/Whats-App-Image-2025-11-03-at-19-02-48-fd85551c.jpg"
