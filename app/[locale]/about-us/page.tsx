@@ -40,7 +40,7 @@ export default function AboutUsPage() {
           </div>
 
           {/* Company Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-8 max-w-7xl mx-auto items-stretch">
             
             {/* Card 1: OBC Care (Current Website) */}
             <div className="bg-card border border-border rounded-3xl p-6 sm:p-8 flex flex-col justify-between space-y-6 hover:shadow-lg hover:border-[#92c83e]/50 transition-all duration-300 group">
@@ -123,6 +123,37 @@ export default function AboutUsPage() {
                   className="w-full bg-[#92c83e]/10 group-hover:bg-[#92c83e] text-[#142e19] group-hover:text-white font-extrabold text-xs sm:text-sm px-4 py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>{t("section4.opt2Btn")}</span>
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              </div>
+            </div>
+
+            {/* Card 4: OBC Angels Care (External link) */}
+            <div className="bg-card border border-border rounded-3xl p-6 sm:p-8 flex flex-col justify-between space-y-6 hover:shadow-lg hover:border-[#92c83e]/50 transition-all duration-300 group">
+              <div className="flex flex-col">
+                {/* Brand Logo Image */}
+                <div className="h-[80px] w-full relative flex items-center justify-start overflow-hidden">
+                  <img
+                    src="/about/obc_angelscare_logo.png"
+                    alt={t("section4.opt4Title")}
+                    className="h-14 w-auto object-contain object-left"
+                  />
+                </div>
+                <h4 className="text-lg font-normal tracking-tight text-foreground group-hover:text-[#92c83e] transition-colors uppercase leading-snug mt-0">
+                  {t("section4.opt4Title")}
+                </h4>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed font-medium mt-4">
+                  {t("section4.opt4Desc")}
+                </p>
+              </div>
+              <div className="pt-4 border-t border-border/45">
+                <a
+                  href="https://obc-angelscare.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-[#92c83e]/10 group-hover:bg-[#92c83e] text-[#142e19] group-hover:text-white font-extrabold text-xs sm:text-sm px-4 py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <span>{t("section4.opt4Btn")}</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>

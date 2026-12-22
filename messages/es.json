@@ -2336,7 +2336,10 @@
       "opt2Btn": "Visitar OBC Life Care",
       "opt3Title": "OBC Care",
       "opt3Desc": "Soluciones profesionales de mensajería a bordo para envíos urgentes, de gran valor y de tiempo crítico en todo el mundo.",
-      "opt3Current": "Usted está aquí"
+      "opt3Current": "Usted está aquí",
+      "opt4Title": "OBC Angels Care",
+      "opt4Desc": "Acompañamiento de viaje personalizado para mayores, niños, viajeros solos y quienes necesiten apoyo adicional.",
+      "opt4Btn": "Visitar OBC Angels Care"
     }
   }
 }

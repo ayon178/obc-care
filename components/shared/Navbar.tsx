@@ -66,10 +66,6 @@ const Navbar = () => {
           label: t("subItems.documents"),
           path: "/industries/high-value-confidential-documents",
         },
-        {
-          label: t("subItems.medical"),
-          path: "/industries/medical-transport",
-        },
       ],
     },
     {

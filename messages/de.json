@@ -2336,7 +2336,10 @@
       "opt2Btn": "OBC Life Care besuchen",
       "opt3Title": "OBC Care",
       "opt3Desc": "Professionelle Onboard-Kurierlösungen für dringende, hochwertige und zeitkritische Sendungen weltweit.",
-      "opt3Current": "Sie sind hier"
+      "opt3Current": "Sie sind hier",
+      "opt4Title": "OBC Angels Care",
+      "opt4Desc": "Persönliche Reisebegleitung für Senioren, Kinder, Alleinreisende und alle, die unterwegs zusätzliche Hilfe benötigen.",
+      "opt4Btn": "OBC Angels Care besuchen"
     }
   }
 }

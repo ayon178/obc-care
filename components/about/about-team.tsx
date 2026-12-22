@@ -55,7 +55,7 @@ export default function AboutTeam() {
     {
       name: "Noreleen Neypes",
       role: t("roles.4"),
-      image: "/about/team/noreleen.jpeg", // Reusing image for now
+      image: "/about/team/noreleen.png",
       icon: <ClipboardList className="h-8 w-8" />,
       contact: "+44 7700 183290",
       socials: {
@@ -65,7 +65,7 @@ export default function AboutTeam() {
     {
       name: "Bea Olalo",
       role: t("roles.6"),
-      image: "/about/team/bea.jpeg",
+      image: "/about/team/bea.png",
       icon: <ClipboardList className="h-8 w-8" />,
       contact: "+44 7700 183581",
       socials: {

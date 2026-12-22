@@ -40,9 +40,9 @@ export default function IndustriesBanner() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="inline-flex items-center gap-2 px-2 py-0.5 rounded-full bg-white/10 text-white/90 text-[10px] sm:text-[11px] backdrop-blur self-end"
+              className="inline-flex items-center gap-3 px-5 py-2 mb-2 rounded-full bg-white/10 text-white/95 text-base sm:text-lg md:text-xl lg:text-2xl font-medium backdrop-blur self-end"
             >
-              <Factory className="w-3 h-3" />
+              <Factory className="w-5 h-5 sm:w-6 sm:h-6" />
               {t("badge")}
             </motion.span>
             <motion.h1
